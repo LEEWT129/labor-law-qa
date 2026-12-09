@@ -8,4 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Secrets（API key 等機密設定，請參考 .env.example）
 .env
+
+# Raw data（全國法規資料庫原始檔，檔案大且可重新下載）
+# 下載：https://data.gov.tw/dataset/18289
+data/FalV.xml
